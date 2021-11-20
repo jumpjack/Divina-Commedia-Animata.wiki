@@ -1,1 +1,2 @@
-Welcome to the Divina-Commedia-Animata wiki!
+ - [Funzionamento del programma](https://github.com/jumpjack/Divina-Commedia-Animata/wiki/Funzionamento-del-programma)
+ - [Definizione dei movimenti](https://github.com/jumpjack/Divina-Commedia-Animata/wiki/Struttura-dei-dati-di-movimento)
