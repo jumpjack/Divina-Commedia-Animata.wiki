@@ -1,2 +1,3 @@
  - [Funzionamento del programma](https://github.com/jumpjack/Divina-Commedia-Animata/wiki/Funzionamento-del-programma)
  - [Definizione dei movimenti](https://github.com/jumpjack/Divina-Commedia-Animata/wiki/Struttura-dei-dati-di-movimento)
+ - [Come contribuire: animare le illustazioni](https://github.com/jumpjack/Divina-Commedia-Animata/wiki/Come-contribuire:-animare-le-illustazioni)
