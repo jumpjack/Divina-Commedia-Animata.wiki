@@ -60,3 +60,15 @@ Dovendo muovere tutta l'area di destra, si andrebbe a scoprire il bianco della p
 
 Nel caso di sinistra, l'area di immagine si muove verso destra senza che siano state apportate correzioni all'illustrazione originale, quindi si andrà a scoprire il bianco dell'immagine, cioè l'area che non è mai stata disegnata. Piuttosto che disegnare a mano tutta la zona bianca, cosa che potrebbe risultare difficile o impossibile per aree grandi, si può procedere invece come illustrato nella parte destra dell'immagine: l'area da spostare verso destra viene preliminarmente spostata di qualche pixel a sinistra, prima di iniziare lo spostamento; in questo modo, quando quest'area si muoverà verso destra andrà a scoprire una parte di immagine pre-esistente anzichè il bianco.
 
+Facendo quantosopra, cioè spostando "in anticipo" alcune aree dell'immagine più verso il centro prima dell'inizio dell'animazione, ovviamente ne risentiranno i bordi dell'immagine, in cui compariranno delle aree bianche; bisognerà allora sovrapporre al lato destro dell'illustrazione un'immagine consistente in un rettangolo verticale bianco; qui sotto è rappresentato in grigio per evidenziarlo:
+
+![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/bordo.png)
+
+Stessa cosa si può  fare su tutti e 4 i bordi dell'illustrazione, che così risulterà un po' più piccola, ma in compenso non mostrerà artifizi e cancellazioni resesi necessarie per realizzare l'animazione.
+
+Il risultato finale:
+
+![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/01_01_46/anim.mini.gif)
+
+In realtà la creazione dell'animazione gif finale è ancora un po' rozza, per cui si è reso necessario elaborarla ulteriormente: utilizzando il programma [Ulead Gif animator](http://windowsdraw.altervista.org/ulead-gif-animator.zip), antichissimo e non più supportato da anni ma ancora estremamente valido, l'immagine è stata ritagliata e rimpicciolita per adattarle a questa pagina.
+
