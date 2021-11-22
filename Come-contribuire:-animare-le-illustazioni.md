@@ -40,7 +40,7 @@ E' importante tenere presente che poichè nelle illustrazioni originali l'inform
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/blob/master/immagini/clone.png)
 
-L'immagine su cui deve muoversi l'uccello va quindi modificata per eliminare l' "ombra" dell'uccello stesso. Chiaramente però non si può semplicemente "cancellarlo" nel senso tradizionale del termoie, altrimenti succederebbe questo:
+L'immagine su cui deve muoversi l'uccello va quindi modificata per eliminare l' "ombra" dell'uccello stesso. Chiaramente però non si può semplicemente "cancellarlo" nel senso tradizionale del termine, altrimenti succederebbe questo:
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/blob/master/immagini/canc-err2.png)
 
@@ -48,7 +48,7 @@ Bisogna invece sostituirlo con i colori e gli elementi che circondano l'uccello,
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/blob/master/immagini/canc.png)
 
-Per lo stesso motivo, quando si muove un'area dell'illustrazione per dare il senso di profondità, bisogna tenere a mente che la zona di sfondo che andrà ad essere scoperta dallo spostamento dell'area in primo piano, non è stata mai disegnata dall'autore dell'illustrazione; si può quindi ricorrere allo stratagemma di cui sopra, disegnando la parte mancante, oppure, se l'area da spostare è molto grande, far partire il suo spostamento da uan posizione iniziale diversa da quella originale.
+Per lo stesso motivo, quando si muove un'area dell'illustrazione per dare il senso di profondità, bisogna tenere a mente che la zona di sfondo che andrà ad essere scoperta dallo spostamento dell'area in primo piano, non è stata mai disegnata dall'autore dell'illustrazione; si può quindi ricorrere allo stratagemma di cui sopra, disegnando la parte mancante, oppure, se l'area da spostare è molto grande, far partire il suo spostamento da una posizione iniziale diversa da quella originale.
 
 Anche qui un'immagine vale più di mille parole. Partendo sempre dall'immagine precedente:
 
@@ -58,9 +58,13 @@ Dovendo muovere tutta l'area di destra, si andrebbe a scoprire il bianco della p
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/bordi.png)
 
-Nel caso di sinistra, l'area di immagine si muove verso destra senza che siano state apportate correzioni all'illustrazione originale, quindi si andrà a scoprire il bianco dell'immagine, cioè l'area che non è mai stata disegnata. Piuttosto che disegnare a mano tutta la zona bianca, cosa che potrebbe risultare difficile o impossibile per aree grandi, si può procedere invece come illustrato nella parte destra dell'immagine: l'area da spostare verso destra viene preliminarmente spostata di qualche pixel a sinistra, prima di iniziare lo spostamento; in questo modo, quando quest'area si muoverà verso destra andrà a scoprire una parte di immagine pre-esistente anzichè il bianco.
+Nel caso di sinistra, l'area di immagine viene mossa, nell'animazione, verso destra senza che siano state apportate correzioni all'illustrazione originale, quindi si andrà a scoprire il bianco dell'immagine, cioè l'area che non è mai stata disegnata. Piuttosto che disegnare a mano tutta la zona bianca, cosa che potrebbe risultare difficile o impossibile per aree grandi, si può procedere invece come illustrato nella parte destra dell'immagine: l'area da spostare verso destra viene preliminarmente spostata di qualche pixel a sinistra, prima di iniziare lo spostamento; in questo modo, quando quest'area si muoverà verso destra andrà a scoprire una parte di immagine pre-esistente anzichè il bianco.
 
-Facendo quantosopra, cioè spostando "in anticipo" alcune aree dell'immagine più verso il centro prima dell'inizio dell'animazione, ovviamente ne risentiranno i bordi dell'immagine, in cui compariranno delle aree bianche; bisognerà allora sovrapporre al lato destro dell'illustrazione un'immagine consistente in un rettangolo verticale bianco; qui sotto è rappresentato in grigio per evidenziarlo:
+Questo offest iniziale viene indicato nel file move.js:
+
+![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/offset.png)
+
+Facendo quanto sopra, cioè spostando "in anticipo" alcune aree dell'immagine più verso il centro prima dell'inizio dell'animazione, ovviamente ne risentiranno i bordi dell'immagine, in cui compariranno delle aree bianche; bisognerà allora sovrapporre al lato destro dell'illustrazione un'immagine consistente in un rettangolo verticale bianco; qui sotto è rappresentato in grigio per evidenziarlo:
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/bordo.png)
 
