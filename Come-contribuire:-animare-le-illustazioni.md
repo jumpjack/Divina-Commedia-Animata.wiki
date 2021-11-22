@@ -22,7 +22,7 @@ L'immagine andrà poi salvata specificando che il colore usato per la cancellazi
 
 L'operazione va ripetuta per tutti gli oggetti in movimento.
 
-##Tridimensionalità
+## Tridimensionalità
 
 Da notare che il movimento può essere usato non solo per animare i personaggi, ma anche per dare profondità all'immagine: facendo infatti muovere a velocità diverse aree dell'illustrazioni che corrispondono a oggetti a distanze diverse dall'osservatore, si avrà un effetto di "profondità simulata":
 
