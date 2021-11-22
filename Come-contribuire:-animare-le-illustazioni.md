@@ -36,7 +36,7 @@ Dante e Virgilio vengono mosso davanti al livello 2 (rocce di sfondo) ma dietro 
 
 ### Sovrapposizione degli strati
 
-E' importante tenete presente che poichè nelle illustrazioni originali l'informazioni sulla profondità di immagine non è presente, in tali illustrazioni mancano delle parti di immagine, che vanno aggiunti a mano. Ad esempio, per far muovere l'uccello di cui sopra non è sufficiente scontornarlo: nella parte di immagine che costituisce lo sfondo, infatti, l'uccello rimarrebbe presente, per cui limitandosi a spostare l'uccello sull'immagine di sfondo, comparirebbe un "clone" dell'uccello, fermo nella posizione originale:
+E' importante tenere presente che poichè nelle illustrazioni originali l'informazione sulla profondità di immagine non è presente, in tali illustrazioni mancano delle parti di immagine, che vanno aggiunte a mano. Ad esempio, per far muovere l'uccello di cui sopra non è sufficiente scontornarlo: nella parte di immagine che costituisce lo sfondo, infatti, l'uccello rimarrebbe presente, per cui limitandosi a spostare l'uccello sull'immagine di sfondo, comparirebbe un "clone" dell'uccello, fermo nella posizione originale:
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/blob/master/immagini/clone.png)
 
