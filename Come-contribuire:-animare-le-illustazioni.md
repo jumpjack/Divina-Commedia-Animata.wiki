@@ -68,7 +68,9 @@ Facendo quanto sopra, cioè spostando "in anticipo" alcune aree dell'immagine pi
 
 ![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/bordo.png)
 
-Stessa cosa si può  fare su tutti e 4 i bordi dell'illustrazione, che così risulterà un po' più piccola, ma in compenso non mostrerà artifizi e cancellazioni resesi necessarie per realizzare l'animazione.
+In realtà conviene rifilare tuti e 4 i bordi in una volta sola, e piuttosto che sovrapporre 4 rettangoli distinti, conviene sovrapporre un'unica grande cornice; per ralizzare materialmente tale cornice bisogna creare un rettangolo grande quanto l'illustrazione originale, e all'interno di esso colorare col colore trasparente un rettangolo un po' più stretto dell'illustrazione originale; sovrapponendolo all'illustrazione, si oterrà la rifilatura dei bord; il processo è illustrato qui sotto, con la cornice colorata in grigio anzichè in bianco, per chiarezza:
+
+![](https://github.com/jumpjack/Divina-Commedia-Animata/raw/master/immagini/bordo2.png)
 
 Il risultato finale:
 
